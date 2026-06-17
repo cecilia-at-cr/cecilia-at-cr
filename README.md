@@ -1,5 +1,7 @@
-## Hi there 👋
+## Hi, I'm Cecilia 👋
+A software dev consultant at [Columbia Road](https://www.columbiaroad.com/?utm_medium=ppc&utm_campaign=FI%2BSE-Website+traffic-Search-Brand&utm_source=adwords&utm_term=columbia%20road&hsa_mt=e&hsa_acc=9110972899&hsa_tgt=kwd-299732420561&hsa_kw=columbia%20road&hsa_ad=797783998928&hsa_src=g&hsa_ver=3&hsa_net=adwords&hsa_cam=20980794621&hsa_grp=162279954870&gad_source=1&gad_campaignid=20980794621&gbraid=0AAAAADMiCkzGkPfsC2nxbrzB-Tw1zrQ4n&gclid=Cj0KCQjwi8nRBhDhARIsAHZf_pZjxoNgqpsBrmxZ5RgUYpi0H3paIB1dSE24qx6EF-lBj5EHwLbAS7caAsuhEALw_wcB). We help companies to sell better. 
 
+![GitHub Streak](https://streak-stats.demolab.com?user=cecilia-at-cr)
 <!--
 **cecilia-at-cr/cecilia-at-cr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
